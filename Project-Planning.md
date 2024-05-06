@@ -1,6 +1,6 @@
 * Task: What is planned
 * What's Finished: what you have done for the week
-* [Meeting Notes](https://docs.google.com/document/d/1mN6P-Am4i5SJ4sfqMFbvTlDQly0sMk7qlKnNBBDqXLE/edit)
+* [Meeting Minutes](https://docs.google.com/document/d/1mN6P-Am4i5SJ4sfqMFbvTlDQly0sMk7qlKnNBBDqXLE/edit)
 
 ## Week of May 6th
 
