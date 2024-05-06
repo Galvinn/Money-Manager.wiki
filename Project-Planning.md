@@ -1,7 +1,7 @@
-## Week of May 6th
-
 * Task: What is planned
 * What's Finished: what you have done for the week
+
+## Week of May 6th
 
 | Member  | Task   | What's finished|
 |------------|------------|------------|
