@@ -2,6 +2,6 @@
 
 ## Team Members
 * 
-* 
-* Zongxin Liu                (Galvinn & J6249)        zongxin
-*
+* Tina Nguyen(Tina-Nguyen3004)
+* Zongxin Liu(Galvinn)        
+* Dongping (Dongping-chen11)
