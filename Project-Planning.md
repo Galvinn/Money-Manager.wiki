@@ -1,5 +1,5 @@
 ## Week of May 6th
-| Member  | Task   | Status|
+| Member  | Task   | What's finished|
 |------------|------------|------------|
 | Sandhya |  |  |
 | Zongxin |  |  |
@@ -7,7 +7,7 @@
 | Tina |  |  |
 
 ## Week of May 13th
-| Member  | Task   | Status|
+| Member  | Task   | What's finished|
 |------------|------------|------------|
 | Sandhya |  |  |
 | Zongxin |  |  |
@@ -15,7 +15,7 @@
 | Tina |  |  |
 
 ## Week of May 20th
-| Member  | Task   | Status|
+| Member  | Task   | What's finished|
 |------------|------------|------------|
 | Sandhya |  |  |
 | Zongxin |  |  |
