@@ -1,6 +1,6 @@
 ## Week of May 6th
 | Member  | Task   | Status|
-|------------|------------|
+|------------|------------|------------|
 | Sandhya |  |  |
 | Zongxin |  |  |
 | Dongping |  |  |
