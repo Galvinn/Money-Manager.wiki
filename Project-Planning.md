@@ -1,7 +1,22 @@
 ## Week of May 6th
-| Member  | Task   |
+| Member  | Task   | Status|
 |------------|------------|
-| Sandhya |  |
-| Zongxin |  |
-| Dongping |  |
-| Tina |  |
+| Sandhya |  |  |
+| Zongxin |  |  |
+| Dongping |  |  |
+| Tina |  |  |
+
+
+| Member  | Task   | Status|
+|------------|------------|------------|
+| Sandhya |  |  |
+| Zongxin |  |  |
+| Dongping |  |  |
+| Tina |  |  |
+
+| Member  | Task   | Status|
+|------------|------------|------------|
+| Sandhya |  |  |
+| Zongxin |  |  |
+| Dongping |  |  |
+| Tina |  |  |
