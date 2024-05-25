@@ -20,8 +20,8 @@
 | Tina |  |  |
 
 Discussing user stories 
-*For the upcoming week
-*Tina will call Sandhya to update with Sandhya
-*Galvin will take a look, and figure out how to do the Savings (accounts)
-*Everyone thinking about how to do user stories, and start to do Figma
-*Meeting next week Friday 9 PM MT
+* For the upcoming week
+* Tina will call Sandhya to update with Sandhya
+* Galvin will take a look, and figure out how to do the Savings (accounts)
+* Everyone thinking about how to do user stories, and start to do Figma
+* Meeting next week Friday 9 PM MT
